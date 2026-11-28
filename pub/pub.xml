@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <publist>
   <pub type="misc">
+    <title>DCMI 2026参加報告</title>
+    <author>高久雅生</author>
+    <conference>情報組織化研究グループ月例研究会報告</conference>
+    <year>2026</year>
+    <month>11</month>
+    <city>オンライン</city>
+    <language>ja</language>
+    <date>2026-11-28</date>
+    <url>https://josoken.digick.jp/meeting/2026/202611.html</url>
+    <slides>https://josoken.digick.jp/meeting/2026/202611takaku.pdf</slides>
+  </pub>
+  <pub type="misc">
     <title>AI時代に学術情報をどう探し、どう使うか</title>
     <subtitle>研究の様々な場面と一研究者の経験から</subtitle>
     <author>高久雅生</author>
