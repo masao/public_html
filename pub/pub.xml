@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <publist>
+  <pub type="journal">
+    <title>学習指導要領と教科書をデータでつなぐLOD の構築と教材探索への活用</title>
+    <author>江草由佳</author>
+    <author>高久雅生</author>
+    <journal>情報処理</journal>
+    <volume>68</volume>
+    <number>2</number>
+    <year>2027</year>
+    <month>2</month>
+    <page>4</page>
+    <!--
+      <start>s87</start>
+      <end>s90</end>
+    </page>
+    -->
+    <language>ja</language>
+    <date>2026-01-15</date>
+  </pub>
   <pub type="misc">
     <title>DCMI 2026参加報告</title>
     <author>高久雅生</author>
