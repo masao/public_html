@@ -1,5 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <publist>
+  <pub type="misc">
+    <title>ローカル識別子はPIDグラフの拡充に貢献するか?</title>
+    <author>叢艶</author>
+    <author>高久雅生</author>
+    <author>青木学聡</author>
+    <author>松原茂樹</author>
+    <conference>第31回情報知識学フォーラム</conference>
+    <city>東京</city>
+    <journal>情報知識学会誌</journal>
+    <volume>35</volume>
+    <number>4</number>
+    <year>2027</year>
+    <month>1</month>
+    <page>7</page>
+    <!--
+    <page>
+      <start>304</start>
+      <end>314</end>
+    </page>
+    -->
+    <language>ja</language>
+    <date>2027-01-23</date>
+  </pub>
   <pub type="journal">
     <title>学習指導要領と教科書をデータでつなぐLODの構築と教材探索への活用</title>
     <author>江草由佳</author>
